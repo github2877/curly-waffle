@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe Hideout | Coffee, books and a quiet corner</title>
+  <meta name="description" content="Cafe Hideout is a small neighborhood cafe with slow-brewed coffee, fresh bakes and a corner table waiting for you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Cafe Hideout home">Cafe Hideout</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#chef">Our chef</a></li>
+        <li><a href="#reserve" class="nav-cta">Reserve a table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Find the corner table. Stay a while.</h1>
+        <p>Slow-brewed coffee, bakes out of the oven by 7 a.m., and a shelf of books you're welcome to borrow. Open daily, 7 a.m. to 9 p.m.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reserve">Reserve a table</a>
+          <a class="btn btn-ghost" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <div class="hero-lamp" aria-hidden="true">
+        <div class="cup">
+          <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section" aria-labelledby="menu-title">
+      <div class="section-head">
+        <h2 id="menu-title">What's brewing</h2>
+        <p>Everything is made in-house each morning.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="coffee" aria-pressed="false">Coffee</button>
+        <button class="chip" data-filter="bakes" aria-pressed="false">Bakes</button>
+        <button class="chip" data-filter="plates" aria-pressed="false">Plates</button>
+      </div>
+      <ul class="menu-grid">
+        <li class="menu-item" data-category="coffee">
+          <article>
+            <h3>Hideout latte</h3>
+            <p>Double espresso, steamed milk, a touch of brown-sugar syrup.</p>
+            <span class="price">$4.80</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="coffee">
+          <article>
+            <h3>Cardamom cortado</h3>
+            <p>Equal parts espresso and warm milk, spiced with ground cardamom.</p>
+            <span class="price">$4.20</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="coffee">
+          <article>
+            <h3>Slow-drip filter</h3>
+            <p>Single-origin beans, brewed by hand over four minutes.</p>
+            <span class="price">$3.90</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="bakes">
+          <article>
+            <h3>Brown butter croissant</h3>
+            <p>Laminated for three days, baked until the edges shatter.</p>
+            <span class="price">$3.60</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="bakes">
+          <article>
+            <h3>Apple walnut loaf</h3>
+            <p>Moist, lightly spiced, served warm with salted butter.</p>
+            <span class="price">$4.10</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="plates">
+          <article>
+            <h3>Shakshuka toast</h3>
+            <p>Sourdough, spiced tomato, baked egg, feta and herbs.</p>
+            <span class="price">$9.50</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="plates">
+          <article>
+            <h3>Mushroom melt</h3>
+            <p>Roasted mushrooms, gruyère and thyme on griddled rye.</p>
+            <span class="price">$10.20</span>
+          </article>
+        </li>
+        <li class="menu-item" data-category="bakes">
+          <article>
+            <h3>Cinnamon knot</h3>
+            <p>Soft dough twisted with cinnamon sugar and orange zest.</p>
+            <span class="price">$3.80</span>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="chef" class="section chef" aria-labelledby="chef-title">
+      <figure class="chef-photo">
+        <svg viewBox="0 0 200 240" role="img" aria-label="Illustration of Chef Marisol Vega holding a tray of bread">
+          <rect width="200" height="240" fill="#4a2f24"/>
+          <circle cx="100" cy="90" r="38" fill="#e0a87c"/>
+          <path d="M58 70c0-30 84-30 84 0v10H58z" fill="#f4ead9"/>
+          <rect x="60" y="56" width="80" height="18" rx="9" fill="#f4ead9"/>
+          <path d="M40 240c0-62 30-96 60-96s60 34 60 96z" fill="#6f7f5b"/>
+          <ellipse cx="100" cy="196" rx="52" ry="9" fill="#f2b35e"/>
+          <ellipse cx="78" cy="188" rx="16" ry="9" fill="#c27a3a"/>
+          <ellipse cx="108" cy="186" rx="18" ry="10" fill="#d8914a"/>
+          <circle cx="88" cy="90" r="3" fill="#2a1a14"/><circle cx="112" cy="90" r="3" fill="#2a1a14"/>
+          <path d="M90 105q10 8 20 0" stroke="#2a1a14" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <figcaption>Chef Marisol Vega, in the kitchen before sunrise.</figcaption>
+      </figure>
+      <div class="chef-copy">
+        <h2 id="chef-title">Meet Marisol, the one who bakes at 4 a.m.</h2>
+        <p>Marisol trained in Oaxaca and Lyon before opening Hideout's kitchen. Her rule is simple: use fewer ingredients, and use better ones.</p>
+        <blockquote>
+          <p>A good cafe makes you feel like you've been expected.</p>
+        </blockquote>
+        <p>Ask her about this week's special. It's rarely on the board.</p>
+      </div>
+    </section>
+
+    <section id="reserve" class="section reserve" aria-labelledby="reserve-title">
+      <div class="section-head">
+        <h2 id="reserve-title">Save your seat</h2>
+        <p>Tables are held for 15 minutes. For groups over 8, call us.</p>
+      </div>
+      <form id="reservation-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <span class="error" data-for="name"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <span class="error" data-for="email"></span>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input id="date" name="date" type="date" required>
+          <span class="error" data-for="date"></span>
+        </div>
+        <div class="field">
+          <label for="time">Time</label>
+          <select id="time" name="time" required>
+            <option value="">Choose a time</option>
+          </select>
+          <span class="error" data-for="time"></span>
+        </div>
+        <div class="field">
+          <label for="guests">Guests</label>
+          <input id="guests" name="guests" type="number" min="1" max="8" value="2" required>
+          <span class="error" data-for="guests"></span>
+        </div>
+        <div class="field field-wide">
+          <label for="notes">Anything we should know? (optional)</label>
+          <textarea id="notes" name="notes" rows="3"></textarea>
+        </div>
+        <button class="btn btn-primary field-wide" type="submit">Reserve table</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Cafe Hideout</strong> · 14 Lantern Lane</p>
+    <p>Open daily, 7 a.m. to 9 p.m. · hello@cafehideout.example</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
